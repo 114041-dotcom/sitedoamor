@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar no Cantinho 💖</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Bem-vindos ao nosso cantinho 💖</h1>
+    <form id="login-form">
+      <input type="text" id="username" placeholder="Nome de usuário" required>
+      <input type="password" id="password" placeholder="Senha" required>
+      <button type="submit">Entrar</button>
+      <div class="link" id="show-register">Não tem conta? Cadastre-se</div>
+      <div class="error" id="login-error"></div>
+    </form>
+    <form id="register-form" style="display:none;" enctype="multipart/form-data">
+      <input type="text" id="reg-username" placeholder="Nome de usuário" required>
+      <input type="email" id="reg-email" placeholder="E-mail" required>
+      <input type="password" id="reg-password" placeholder="Senha" required>
+      <label style="margin-top:8px;display:block;">Foto de perfil:
+        <input type="file" id="reg-photo" accept="image/*" style="margin-top:4px;">
+      </label>
+      <button type="submit">Cadastrar</button>
+      <div class="link" id="show-login">Já tem conta? Entrar</div>
+      <div class="error" id="register-error"></div>
+    </form>
+  </div>
+  <script src="/js/login.js"></script>
+</body>
+</html>
